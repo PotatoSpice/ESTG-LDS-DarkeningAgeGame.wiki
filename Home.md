@@ -11,7 +11,7 @@ Esta Wiki servirá como *portão principal* para entender o processo de desenvol
 - [[Home|Home]]
 - [[Composição da Equipa e Tarefas Atribuidas|Equipa e Responsabilidades]]
 - [[Tecnologias Adotadas, Ferramentas e Dependências|Ferramentas e Tecnologia]]
-- [[Conceitos e Funcionamento do Jogo|Game Concept]]
+- [[Conceitos e Funcionamento do Jogo|Conceitos do Jogo]]
 - [[Como entender o Repositório|Configuração do Repositório]]
 - [[Fases do Desenvolvimento|Sprints, Revisões e Retrospetivas]]
 

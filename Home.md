@@ -12,7 +12,7 @@ Esta Wiki servirá como *portão principal* para entender o processo de desenvol
 - [Composição da Equipa e Tarefas Atribuidas](Equipa e Responsabilidades)
 - [Tecnologias Adotadas, Ferramentas e Dependências](Ferramentas e Tecnologia)
 - [Conceitos e Funcionamento do Jogo](Game Concept)
-- [Como entender o Repositório](Configuração do Repositório)
+- [Como entender o Repositório](Configuração_do_Repositório)
 - [Fases do Desenvolvimento](Sprints, Revisões e Retrospetivas)
 
 <div align="center"><img align="center" src="https://user-images.githubusercontent.com/44165718/105226974-9cbfd780-5b58-11eb-99dd-29e7ae8dc64b.png"></div>

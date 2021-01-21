@@ -13,7 +13,7 @@
 
 # SCRUM + GitLab
 
-Todo o desenvolvimento do projeto decorreu na plataforma [GitLab da instituição](gitlab.estg.ipp.pt). <br/> Ou seja, todo o processo de *Continuous Integration* e utilização da metodologia àgil [SCRUM](https://en.wikipedia.org/wiki/Scrum_%28software_development%29) não estará documentado neste repositório GitHub. Contudo, é de notar a metodologia que foi seguida para execução do projeto.
+Todo o desenvolvimento do projeto decorreu na plataforma [GitLab da instituição](https://gitlab.estg.ipp.pt). <br/> Ou seja, todo o processo de *Continuous Integration* e utilização da metodologia àgil [SCRUM](https://en.wikipedia.org/wiki/Scrum_%28software_development%29) não estará documentado neste repositório GitHub. Contudo, é de notar a metodologia que foi seguida para execução do projeto.
 
 > Visto que o projeto tem como objetivo a integração da metodologia ágil [SCRUM](https://en.wikipedia.org/wiki/Scrum_%28software_development%29) para todo o desenvolvimento, tal como a utilização do GitLab como repositório único de toda a informação gerada, é inevitável a adoção de um conjunto de medidas a seguir.
 

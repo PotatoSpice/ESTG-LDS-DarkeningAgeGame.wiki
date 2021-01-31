@@ -6,7 +6,7 @@ Tendo em consideração as pesquisas e análises realizadas por parte do grupo, 
 
 ![dotNetCoreLogo](https://user-images.githubusercontent.com/44165718/105259719-351f8180-5b84-11eb-8acd-0677ad292935.jpg)
 
-- É previsto a utilização da framework [ASP.NET Core 3.0](https://docs.microsoft.com/en-us/aspnet/core/release-notes/aspnetcore-3.0?view=aspnetcore-5.0) num componente de considerável dimensão do projeto. No nosso caso, referimo-nos a um serviço web RESTful e um serviço de comunicação *real-time*, para sistemas de chat e atualizações constantes do jogo para vários clientes.
+- É previsto a utilização da framework [ASP.NET Core 3.1](https://docs.microsoft.com/en-us/aspnet/core/release-notes/aspnetcore-3.1?view=aspnetcore-3.1) num componente de considerável dimensão do projeto. No nosso caso, referimo-nos a um serviço web RESTful e um serviço de comunicação *real-time*, para sistemas de chat e atualizações constantes do jogo para vários clientes.
 
 ![unityLogo](https://user-images.githubusercontent.com/44165718/105259738-41a3da00-5b84-11eb-94f4-d577c4a05e6e.png)
 
